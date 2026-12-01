@@ -12,6 +12,19 @@
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-green" alt="Windows 10/11">
 </p>
 
+## Project status: no longer maintained
+
+This repository is archived and read-only. Version 2.5.2 is the last release; no further features,
+fixes or security updates will be published.
+
+The reason is passkeys. The `pass` storage format, and most of the clients built on it, have no
+support for passkeys (WebAuthn/FIDO2 credentials). As more sites move to passkeys, a `pass`-based
+manager covers a shrinking share of logins, so I have stopped developing this one.
+
+The existing releases stay available on the [releases page](https://github.com/giovi321/pass-winmenu-2/releases)
+and keep working with any `pass` store. The code is MIT-licensed: fork it if you want to continue it.
+Issues and pull requests are closed.
+
 > **Security-audited.** The 2.4.0 release went through a full security review; all confirmed findings are fixed. See [SECURITY-REVIEW.md](SECURITY-REVIEW.md) for the report and [SECURITY.md](SECURITY.md) to report a vulnerability.
 
 If you've ever wished your `pass` store felt as quick on Windows as it does in a terminal, this is for you.
